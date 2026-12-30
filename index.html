@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0b0f17" />
+  <title>Mugen VTT — Boundless Maps. Effortless Play.</title>
+  <meta
+    name="description"
+    content="Self-hosted, system-agnostic Virtual Tabletop with multi-gigapixel tiled maps, 3D dice, tabletop TV mode, built-in accessibility, and AI Agent MCP integration."
+  />
+  <meta property="og:title" content="Mugen VTT — Boundless Maps. Effortless Play." />
+  <meta
+    property="og:description"
+    content="Host your own boundless virtual tabletop in under a minute with Docker. Multi-gigapixel maps, 3D dice, Fog of War, remote tunnels, and AI Agent MCP."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mugen-vtt.github.io/" />
+  <meta property="og:image" content="https://mugen-vtt.github.io/assets/logo.png" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Mugen VTT Home">
+        <img src="./assets/logo.png" alt="" width="36" height="36" class="brand-logo" />
+        <span class="brand-wordmark">MUGEN <span class="brand-badge">VTT</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#videos">Demos</a>
+        <a href="#quickstart">Self-Host</a>
+        <a href="#tunnels">Remote Access</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          class="btn btn-ghost"
+          href="https://www.youtube.com/@MugenVTT"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/>
+          </svg>
+          <span>YouTube</span>
+        </a>
+        <a
+          class="btn btn-primary"
+          href="https://github.com/mugen-vtt/mugen-vtt/releases"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Download
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow">Self-Hosted · System-Agnostic · Multi-Arch Docker</p>
+        <div class="hero-brand-lockup">
+          <img src="./assets/logo.png" alt="Mugen VTT emblem" width="96" height="96" class="hero-logo" />
+        </div>
+        <h1>Boundless Maps.<br /><span class="text-accent">Effortless Play.</span></h1>
+        <p class="hero-subtitle">
+          A modern Virtual Tabletop engineered for massive tiled battlemaps, tactile 3D dice,
+          in-room TV tables, built-in accessibility, and AI-assisted worldbuilding — running on
+          your own hardware in under a minute.
+        </p>
+
+        <div class="hero-cta">
+          <a
+            class="btn btn-primary btn-lg"
+            href="#quickstart"
+          >
+            Self-Host in 60 Seconds
+          </a>
+          <a
+            class="btn btn-secondary btn-lg"
+            href="https://www.youtube.com/@MugenVTT"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M8 5.14v14l11-7-11-7Z"/>
+            </svg>
+            <span>Watch Demos on YouTube</span>
+          </a>
+          <a
+            class="btn btn-ghost btn-lg"
+            href="https://github.com/mugen-vtt/mugen-vtt"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub Setup Repo
+          </a>
+        </div>
+
+        <ul class="pill-strip" aria-label="Platform highlights">
+          <li>Windows · macOS · Linux</li>
+          <li>amd64 &amp; Apple Silicon / ARM64</li>
+          <li>Zero Subscriptions</li>
+          <li>100% Local Data Ownership</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built for GMs, Players &amp; Hybrid Tables</h2>
+          <p>
+            Every feature is designed around fast prep, silky-smooth rendering, and zero friction at
+            the table.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🗺️</div>
+            <h3>1 GiB Mega-Map Tiling</h3>
+            <p>
+              Drop in multi-gigapixel maps, animated WebM/WebP battlemaps, or CzePeku-style
+              <code>.zip</code> packs. Automatic XYZ pyramid tiling streams only what is on screen.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🎲</div>
+            <h3>3D Dice &amp; Any Game System</h3>
+            <p>
+              Physics-driven 3D dice, custom macros, GM secret &amp; blind rolls, and built-in
+              Standard, d20, and Daggerheart (2d12 Hope &amp; Fear with 0–12 Fear tracker) modes.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🌫️</div>
+            <h3>Vector Fog, Portals &amp; Events</h3>
+            <p>
+              Magnetic-snap Fog of War with soft edges, linked stair/portal waypoints with iris
+              transitions, and one-click Campaign Events that swap map variants across the scene.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🛡️</div>
+            <h3>Bestiary Packs &amp; Stamp Mode</h3>
+            <p>
+              Shared Server Library across campaigns, portable <code>.zip</code> token packs,
+              one-click portrait auto-fit, Markdown GM notes with clickable dice, and rapid Stamp
+              placement.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">♿</div>
+            <h3>Accessibility First</h3>
+            <p>
+              Four synced palettes (Standard, Colorblind Safe, Blue-Yellow Safe, High Contrast),
+              85%–150% UI scaling, Reduced Motion, and player-safe hands-free assistive AI play.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🤖</div>
+            <h3>Built-In AI Agent (MCP)</h3>
+            <p>
+              Connect Claude, Cursor, or any Streamable HTTP MCP client with role-scoped API keys
+              to build dungeons, place tokens, import packs, or narrate scenes safely.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- YouTube Demos -->
+    <section id="videos" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>See Mugen VTT in Action</h2>
+          <p>
+            Watch short feature spotlights, quick-start walkthroughs, and tabletop demos on our
+            official YouTube channel.
+          </p>
+        </div>
+
+        <div class="video-banner card">
+          <div class="video-banner-copy">
+            <span class="badge-youtube">YouTube · @MugenVTT</span>
+            <h3>Feature Spotlights &amp; 60-Second Walkthroughs</h3>
+            <p>
+              Explore deep-zoom mega-maps, 3D dice physics, Fog of War, Bestiary packs,
+              accessibility profiles, remote tunnels, and live AI Agent dungeon building.
+            </p>
+            <a
+              class="btn btn-primary"
+              href="https://www.youtube.com/@MugenVTT"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit @MugenVTT on YouTube →
+            </a>
+          </div>
+
+          <ul class="spotlight-list">
+            <li>
+              <a href="https://youtu.be/at9UaqDU6og" target="_blank" rel="noopener noreferrer">
+                <strong>Channel Trailer ↗</strong>
+                <span>Meet Mugen VTT — Boundless Maps. Effortless Play.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://youtu.be/leoCLriLr9o" target="_blank" rel="noopener noreferrer">
+                <strong>1 GiB Mega-Maps &amp; Deep-Zoom Tiling ↗</strong>
+                <span>Seamless XYZ pyramid streaming for massive battlemaps</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://youtu.be/0nE3TVuLC3o" target="_blank" rel="noopener noreferrer">
+                <strong>3D Dice Tray, Physics &amp; Roll Toasts ↗</strong>
+                <span>Tactile 3D dice, macros, and Daggerheart / d20 / Standard modes</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://youtu.be/Saa00otsYcE" target="_blank" rel="noopener noreferrer">
+                <strong>Fog of War &amp; Soft-Edge Reveals ↗</strong>
+                <span>Magnetic snapping, one-click map hide/reveal &amp; follow-along</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://youtu.be/rOX-hsswLpk" target="_blank" rel="noopener noreferrer">
+                <strong>Bestiary Token Templates &amp; Stamp Mode ↗</strong>
+                <span>Reusable templates, rapid 1/2/3/5 stamping &amp; Drop Party</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://youtu.be/2eDmJ1K8CgI" target="_blank" rel="noopener noreferrer">
+                <strong>Host From Home: Remote Tunnels &amp; Live Gate ↗</strong>
+                <span>Zero port forwarding, Standby curtain &amp; Dual-Link Share</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Self-Host Quickstart -->
+    <section id="quickstart" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Self-Host in 3 Steps</h2>
+          <p>
+            All you need is Docker Desktop (Windows/macOS) or Docker Engine with Compose v2
+            (Linux). Zero source code or compilers required.
+          </p>
+        </div>
+
+        <div class="os-tabs" role="tablist" aria-label="Operating system quickstart">
+          <button
+            type="button"
+            class="os-tab"
+            role="tab"
+            id="tab-unix"
+            aria-selected="true"
+            aria-controls="panel-unix"
+          >
+            Linux / macOS
+          </button>
+          <button
+            type="button"
+            class="os-tab"
+            role="tab"
+            id="tab-windows"
+            aria-selected="false"
+            aria-controls="panel-windows"
+          >
+            Windows (PowerShell)
+          </button>
+        </div>
+
+        <div class="quickstart-panels">
+          <div id="panel-unix" role="tabpanel" aria-labelledby="tab-unix" class="code-panel">
+            <div class="code-block copyable">
+              <pre tabindex="0"><code id="cmd-unix">git clone https://github.com/mugen-vtt/mugen-vtt.git
+cd mugen-vtt
+./setup.sh</code></pre>
+              <span class="copy">
+                <button
+                  type="button"
+                  class="copy-button"
+                  command="--copy"
+                  commandfor="cmd-unix"
+                  aria-label="Copy Linux and macOS setup commands"
+                >
+                  <svg class="icon icon-copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                  <svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg>
+                </button>
+                <span class="tip" role="status"></span>
+              </span>
+            </div>
+          </div>
+
+          <div id="panel-windows" role="tabpanel" aria-labelledby="tab-windows" class="code-panel" hidden>
+            <div class="code-block copyable">
+              <pre tabindex="0"><code id="cmd-windows">git clone https://github.com/mugen-vtt/mugen-vtt.git
+cd mugen-vtt
+powershell -ExecutionPolicy Bypass -File .\setup.ps1</code></pre>
+              <span class="copy">
+                <button
+                  type="button"
+                  class="copy-button"
+                  command="--copy"
+                  commandfor="cmd-windows"
+                  aria-label="Copy Windows PowerShell setup commands"
+                >
+                  <svg class="icon icon-copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                  <svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg>
+                </button>
+                <span class="tip" role="status"></span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="quickstart-meta">
+          <div class="meta-item">
+            <strong>Prefer no Git?</strong> Download <code>mugen-vtt-vX.Y.Z.zip</code> from
+            <a href="https://github.com/mugen-vtt/mugen-vtt/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>,
+            extract, and run <code>setup.sh</code> / <code>setup.ps1</code>.
+          </div>
+          <div class="meta-item">
+            <strong>1-Command Upgrades:</strong>
+            <code>docker compose pull &amp;&amp; docker compose up -d</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Remote Access & Tunnels -->
+    <section id="tunnels" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Host Locally — Go Live When Ready</h2>
+          <p>
+            Mugen VTT defaults to <strong>100% LAN-only</strong>. When you want remote players,
+            pick any built-in least-privilege tunnel sidecar with a GM <strong>Live / Standby</strong>
+            gate.
+          </p>
+        </div>
+
+        <div class="tunnel-grid">
+          <div class="tunnel-card">
+            <h3>Cloudflare Tunnel</h3>
+            <p>Zero-account Quick Tunnel (<code>*.trycloudflare.com</code>) or persistent custom domain.</p>
+          </div>
+          <div class="tunnel-card">
+            <h3>ngrok</h3>
+            <p>Free permanent <code>*.ngrok-free.app</code> domain or ephemeral HTTPS URL.</p>
+          </div>
+          <div class="tunnel-card">
+            <h3>zrok (OpenZiti)</h3>
+            <p>Open-source, interstitial-free ephemeral or reserved public shares.</p>
+          </div>
+          <div class="tunnel-card">
+            <h3>Tailscale</h3>
+            <p>Public <code>*.ts.net</code> Funnel or private WireGuard Tailnet Serve.</p>
+          </div>
+          <div class="tunnel-card">
+            <h3>Mugen Relay</h3>
+            <p>1-step CapRover / VPS deploy directly from <code>ghcr.io/mugen-vtt/mugen-vtt-relay</code>.</p>
+          </div>
+          <div class="tunnel-card">
+            <h3>Custom Reverse Proxy</h3>
+            <p>Plug cleanly behind your existing Caddy, Nginx, or Traefik setup.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/logo.png" alt="" width="28" height="28" class="brand-logo" />
+        <span><strong>Mugen VTT</strong> — Boundless Maps. Effortless Play.</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="https://github.com/mugen-vtt/mugen-vtt" target="_blank" rel="noopener noreferrer">Setup Repo</a>
+        <a href="https://github.com/mugen-vtt/mugen-vtt/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://www.youtube.com/@MugenVTT" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://github.com/mugen-vtt/mugen-vtt/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
